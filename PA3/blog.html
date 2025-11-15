@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@300;500&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
+
+<style>
+    body {
+        font-family: 'Quicksand', sans-serif;
+        margin: 0 250px; 
+        padding: 300px 0 0 0; 
+        color: #333;
+        box-sizing: border-box;
+    }
+    
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background-color: white; 
+        padding: 0 250px; 
+        box-sizing: border-box;
+    }
+    .titulo {
+        text-align: center;
+        padding: 55px 0 30px 0;
+    }
+    .titulo h1 {
+        font-family: 'Advent Pro', sans-serif;
+        font-weight: 300;
+        font-size: 6.6em;
+        margin: 0;
+        color: #222;
+        font-style: italic; 
+    }
+    #menu {
+        list-style: none;
+        padding: 0;
+        margin: 0 auto 20px auto; 
+        display: flex;
+        justify-content: center;
+        border-bottom: 1px solid #ddd;
+        width: 80%;
+        max-width: 1350px; 
+    }
+    #menu li {
+        margin: 0 22px;
+    }
+    #menu li a {
+        text-decoration: none;
+        color: #3f68a5; 
+        padding: 14px 0; 
+        display: block;
+        border-bottom: 5px solid transparent; 
+        transition: color 0.3s;
+    }
+    #menu li a:hover {
+        color: #3f68a583;
+    }
+    
+    #menu li a.active {
+        color: #3f68a5; 
+        border-bottom: 5px solid #ad6624;
+        font-weight: 600;
+    }
+    .imagen {
+        width: 75%; 
+        margin: 0 auto; 
+    }
+    .imagen img {
+        width: 100%; 
+        height: auto;
+    }
+    footer{
+        text-align: center;
+        margin-top: 20px;
+    }
+    .redesiconos {
+        margin-top: 30px; 
+        margin-bottom: 500px;
+    }
+    .redesiconos a {
+        color: #222;
+        font-size: 2.0em; 
+        margin: 0 15px;
+        transition: color 0.3s;
+    }
+        
+    .redesiconos a:hover {
+        color: #3f68a5;
+    }
+    .caja1{
+        display: flex; 
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 20px;
+        padding: 0 10px;
+        width: 75%; 
+        margin: 0 auto; 
+    }
+    .caja1 h1{
+        flex-grow: 1; 
+        text-align: center; 
+        margin: 0;
+        padding-left: 150px;
+    }
+    .info{
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        max-width: 120px;
+        text-align: center;
+    }
+    .info img{
+        width: 60px; 
+        height: 60px; 
+        border-radius: 50%; 
+        object-fit: cover; 
+        margin-bottom: 5px;
+    }
+    .info p{
+        margin: 0; 
+    }
+    #texto p{
+        font-size: 1.2em;
+        color: #ad6624;
+        }
+    .caja2 img{
+        float: left;
+        width: 22.5%;
+        margin: 20px;
+    }
+    .caja2 {
+        padding: 0 10px;
+        width: 70%; 
+        margin: 0 auto; 
+        text-align: justify;
+    }
+    .siguenos {
+        padding: 0 10px;
+        width: 80%; 
+        margin: 0 auto; 
+    }
+        
+</style>
+</head>
+<body>
+
+    <header>
+        <div class="titulo">
+            <h1>fifty coffees</h1>
+        </div>
+
+        <ul id="menu">
+            <li><a href="index.html"><i class="fas fa-heart"></i> INICIO</a></li>
+            <li><a href="nosotros.html"><i class="fas fa-users"></i> NOSOTROS</a></li>
+            <li><a href="blog.html" class="active"><i class="fas fa-pen"></i> BLOG</a></li>
+            <li><a href="galeria.html"><i class="fas fa-images"></i> GALERÍA</a></li>
+            <li><a href="videos.html"><i class="fas fa-video"></i> VIDEOS</a></li>
+            <li><a href="contacto.html"><i class="fas fa-address-book"></i> CONTACTO</a></li>
+        </ul>
+    </header>
+    
+    <div>
+    <div class="imagen">
+        <img src="img/cozyreading.png" alt="imagen3">
+    </div>
+    
+    <div class="caja1">
+        <h1>El Placer del Café</h1>
+        <div class="info">
+            <img src="img/perfil.jpg" alt="perfil"> 
+            <p>Jhon Carlos Huerta Amones</p>
+        </div>
+    </div>
+    </div>
+
+    <div id="texto">
+        <div class="caja2">
+        <p>10/02/23 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Culpa rem similique voluptates suscipit commodi sed quaerat praesentium voluptatem inventore ex tempora ab assumenda tenetur non illum deserunt veritatis minus, quasi cumque ratione repellat a autem qui alias! Dicta consequatur, commodi ex consequuntur vero temporibus laboriosam minus, sed voluptate adipisci iure.</p>
+        <img src="img/cafe.png" alt="cafe">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis similique sit dicta ullam dolorum est veritatis iusto illo alias provident at doloremque perspiciatis culpa nulla, omnis doloribus ipsam repudiandae saepe quia, dolorem exercitationem minima eum? Delectus laborum aliquid voluptate fugiat neque blanditiis distinctio, similique ratione ullam placeat alias at facilis. Vitae quia, corporis repudiandae itaque reiciendis aliquam magnam dolore mollitia similique accusantium error eum quo velit reprehenderit nulla ipsum nesciunt voluptatibus deleniti aliquid odit. Amet fugiat laborum quod unde similique consequatur dolores praesentium corporis!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, voluptas. Voluptatem officia velit possimus reiciendis aliquid molestias soluta explicabo, commodi optio tempore, fugit sit sunt amet veniam et adipisci mollitia. Sint, aliquid fugiat nisi similique nam voluptatem? Velit, molestias voluptates eos minima vel nostrum impedit dicta voluptate itaque quod et. Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti nam omnis vel? Sunt magnam sit, saepe repellendus vero laborum perferendis, inventore porro eius incidunt odit corrupti excepturi qui fugit voluptas?</p>
+        </div>
+        <p class="siguenos">Síguenos en nuestras redes sociales:</p>
+    </div>
+
+    <footer>
+    <div class="redesiconos">
+            <a href="https://x.com/"><i class="fa-brands fa-square-x-twitter"></i></a>
+            <a href="https://www.facebook.com/"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="https://www.instagram.com/"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="https://www.tiktok.com/"><i class="fa-brands fa-tiktok"></i></a>
+    </div>
+    </footer>
+</body>
+</html>

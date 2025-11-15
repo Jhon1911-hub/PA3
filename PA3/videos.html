@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@300;500&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
+
+<style>
+    body {
+        font-family: 'Quicksand', sans-serif;
+        margin: 0 250px; 
+        padding: 300px 0 0 0; 
+        color: #333;
+        box-sizing: border-box;
+    }
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background-color: white; 
+        padding: 0 250px; 
+        box-sizing: border-box;
+    }
+    .titulo {
+        text-align: center;
+        padding: 55px 0 30px 0;
+    }
+    .titulo h1 {
+        font-family: 'Advent Pro', sans-serif;
+        font-weight: 300;
+        font-size: 6.6em;
+        margin: 0;
+        color: #222;
+        font-style: italic; 
+    }
+    #menu {
+        list-style: none;
+        padding: 0;
+        margin: 0 auto 20px auto; 
+        display: flex;
+        justify-content: center;
+        border-bottom: 1px solid #ddd;
+        width: 80%;
+        max-width: 1350px; 
+    }
+    #menu li {
+        margin: 0 22px;
+    }
+    #menu li a {
+        text-decoration: none;
+        color: #3f68a5; 
+        padding: 14px 0; 
+        display: block;
+        border-bottom: 5px solid transparent; 
+        transition: color 0.3s;
+    }
+    #menu li a:hover {
+        color: #3f68a583;
+    }
+    #menu li a.active {
+        color: #3f68a5; 
+        border-bottom: 5px solid #ad6624;
+        font-weight: 600;
+    }
+    footer{
+        text-align: center;
+    }
+    .redesiconos {
+        margin-bottom: 500px;
+    }
+    .redesiconos a {
+        color: #222;
+        font-size: 2.0em; 
+        margin: 0 15px;
+        transition: color 0.3s;
+    }    
+    .redesiconos a:hover {
+        color: #3f68a5;
+    }
+    .bloque1{
+        width: 80%; 
+        margin: 40px auto;
+        font-size: 1.2em;
+    }
+    .bloque1 h1{
+        text-align: center;
+    }
+    .bloque1 p, .bloque2 p{
+        color: #ad6624;
+        text-align: justify;
+    }
+    .bloque2{
+        width: 70%;
+        margin: 40px auto;
+    }
+    .bloque2 iframe {
+        display: block;
+        margin: 0 auto;
+        border: 2px solid #3f68a5;
+        box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.404); 
+    }
+        
+</style>
+</head>
+<body>
+
+    <header>
+        <div class="titulo">
+            <h1>fifty coffees</h1>
+        </div>
+
+        <ul id="menu">
+            <li><a href="index.html"><i class="fas fa-heart"></i> INICIO</a></li>
+            <li><a href="nosotros.html"><i class="fas fa-users"></i> NOSOTROS</a></li>
+            <li><a href="blog.html"><i class="fas fa-pen"></i> BLOG</a></li>
+            <li><a href="galeria.html"><i class="fas fa-images"></i> GALERÍA</a></li>
+            <li><a href="videos.html" class="active"><i class="fas fa-video"></i> VIDEOS</a></li>
+            <li><a href="contacto.html"><i class="fas fa-address-book"></i> CONTACTO</a></li>
+        </ul>
+    </header>
+    <div class="bloque1">
+        <h1>El amor por el café</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officia voluptatem nulla perspiciatis nihil dolor dolore, minima laudantium. In alias velit voluptas itaque porro veniam excepturi nam reprehenderit, vel dolore ullam.</p>
+    </div>
+    <div class="bloque2">
+        <div>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/c76_9R16yeI?si=Y_mFi0YiDkqB-z5E&amp;start=33" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ducimus possimus, eos porro iste temporibus quae. Voluptatem vero pariatur ratione distinctio deleniti id laborum aliquid asperiores sed, eum tempore est nostrum? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Et dignissimos dicta assumenda minus corrupti fugiat repellendus.</p>
+        <div>
+            <iframe title="vimeo-player" src="https://player.vimeo.com/video/314004581?h=acb1e72068" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+        </div>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit officiis exercitationem explicabo. Vel animi ut necessitatibus nesciunt asperiores sapiente et eligendi qui dolorem, tenetur molestias perspiciatis deserunt doloremque atque, quam error delectus ab itaque. Quaerat animi ducimus reprehenderit eum beatae? Quos quaerat expedita blanditiis. Sunt quae aspernatur eligendi tempore. Quas?</p>
+    </div>
+    <footer>
+    <div class="redesiconos">
+            <a href="https://x.com/"><i class="fa-brands fa-square-x-twitter"></i></a>
+            <a href="https://www.facebook.com/"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="https://www.instagram.com/"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="https://www.tiktok.com/"><i class="fa-brands fa-tiktok"></i></a>
+    </div>
+    </footer>
+    </body>
+</html>
+    
